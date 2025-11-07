@@ -1,0 +1,10 @@
+[Unit]
+Description=Windows OpenSSH Agent socket
+
+[Socket]
+ListenStream=%t/wsl-ssh-agent.sock
+SocketMode=0600
+Accept=true
+
+[Install]
+WantedBy=sockets.target

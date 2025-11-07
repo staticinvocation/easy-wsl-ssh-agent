@@ -1,0 +1,9 @@
+[Unit]
+Description=Windows OpenSSH Agent socket relay
+Requires=wsl-ssh-agent.socket
+
+[Service]
+Type=simple
+ExecStart=/bin/sh npiperelay.exe -ei -s //./pipe/openssh-ssh-agent
+StandardInput=socket
+StandardOutput=socket
